@@ -13,10 +13,11 @@ A userscript for Tampermonkey and compatible userscript managers. It helps trans
 ## Installation
 
 1. Install Tampermonkey or a compatible userscript manager.
-2. Open [rvx-ai-tr.user.js](./rvx-ai-tr.user.js), click **Raw**, and install the script.
-3. Open the Russian YouTube or YouTube Music page on RVX Translations.
-4. Choose a translation provider and configure its settings in the script panel.
-5. Click **Перевести** (Translate). Review the result and click **Save Changes** on the website.
+2. **Enable user script execution.** Open your browser's extensions management page, select Tampermonkey, and turn on **Allow User Scripts** if this option is available. Some browsers may also require Developer mode to be enabled.
+3. Open [rvx-ai-tr.user.js](./rvx-ai-tr.user.js), click **Raw**, and install the script.
+4. Open the Russian YouTube or YouTube Music page on RVX Translations.
+5. Choose a translation provider and configure its settings in the script panel.
+6. Click **Перевести** (Translate). Review the result and click **Save Changes** on the website.
 
 The script works on `/youtube/ru-rRU` and `/music/ru-rRU`. Set the string limit to `0` to process all found strings.
 
