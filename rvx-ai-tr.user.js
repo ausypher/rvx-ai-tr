@@ -2,6 +2,8 @@
 // @name         RVX Translations — AI автоперевод Missing Strings
 // @namespace    rvxtranslate.autotranslate
 // @version      3.3.0
+// @updateURL    https://raw.githubusercontent.com/ausypher/rvx-ai-tr/main/rvx-ai-tr.user.js
+// @downloadURL  https://raw.githubusercontent.com/ausypher/rvx-ai-tr/main/rvx-ai-tr.user.js
 // @description  Переводит Original из раздела Missing Strings (Gemini / DeepL / LibreTranslate / MyMemory) и вставляет в Translation
 // @match        https://rvxtranslate.vercel.app/*
 // @grant        GM_xmlhttpRequest
